@@ -1,8 +1,3 @@
-Cleaning Schedule for Home Assistant
-====================================
-
-A simple static frontend for Home Assistant that saves data via a webhook.
-
 Note:
 -----
 Files under `/config/www` are accessible at `/local/...` in Home Assistant.
