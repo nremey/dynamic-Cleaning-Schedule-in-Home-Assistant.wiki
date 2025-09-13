@@ -70,5 +70,6 @@ Testing
 - Changes (new tasks, edit task, erase task, checked tasks) triggers the webhook.
 - data.updated.js will be created/updated in the target folder.
 
+<img width="1831" height="963" alt="Cleaning_schedule_start" src="https://github.com/user-attachments/assets/08982913-bf30-4062-b084-eeeb10b8c171" />
 
 
